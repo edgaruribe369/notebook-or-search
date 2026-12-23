@@ -1,0 +1,7 @@
+{
+ "runs": 40000,
+ "violations": 0,
+ "largest_distance_in_headlines": 0.5133028842687263,
+ "converse_runs": 9750,
+ "converse_violations": 0
+}

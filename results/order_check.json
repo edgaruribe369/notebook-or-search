@@ -1,0 +1,44 @@
+{
+ "example": [
+  1,
+  1,
+  3
+ ],
+ "projects": {
+  "pi-web": {
+   "notes": 513,
+   "steps": 1140,
+   "falls": 5,
+   "again": 0
+  },
+  "tm-pi-extensions": {
+   "notes": 942,
+   "steps": 1128,
+   "falls": 2,
+   "again": 0
+  },
+  "tm-pi-for-excel": {
+   "notes": 5874,
+   "steps": 1176,
+   "falls": 2,
+   "again": 0
+  },
+  "tm-pine-of-glass": {
+   "notes": 2386,
+   "steps": 1164,
+   "falls": 6,
+   "again": 0
+  },
+  "tm-pinet": {
+   "notes": 676,
+   "steps": 948,
+   "falls": 66,
+   "again": 0
+  }
+ },
+ "steps": 5556,
+ "falls": 81,
+ "share": 0.014578833693304536,
+ "prices": 125,
+ "again": 0
+}

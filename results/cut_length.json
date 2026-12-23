@@ -1,0 +1,170 @@
+{
+ "exam_local local above 200 notes": {
+  "sessions": 493,
+  "all": {
+   "price": 15081.272362016556,
+   "nothing": 198259.07946902496,
+   "first200": 224483.19789702364,
+   "base200": 103538.17206593603,
+   "one": 114315.01977793359,
+   "everything": 560289.8661257606,
+   "first200 / nothing": 1.1322719670555912,
+   "base200 / nothing": 0.5222367234995274,
+   "one / nothing": 0.5765941216114322,
+   "one / first200": 0.5092364188003634,
+   "projects where first200 loses to nothing": 0.6
+  },
+  "without_named": {
+   "price": 9247.749142305682,
+   "nothing": 121571.32290321121,
+   "first200": 158383.07749545778,
+   "base200": 84248.32651909321,
+   "one": 77843.33219637939,
+   "everything": 560289.8661257606,
+   "first200 / nothing": 1.302799654664893,
+   "base200 / nothing": 0.6929950625458552,
+   "one / nothing": 0.6403099870711632,
+   "one / first200": 0.49148768559956685,
+   "projects where first200 loses to nothing": 0.6
+  },
+  "fixed": {
+   "price": 10000.0,
+   "nothing": 131460.4462474645,
+   "first200": 164213.7931034483,
+   "base200": 84031.23732251521,
+   "one": 78920.35294117648,
+   "everything": 560289.8661257606,
+   "first200 / nothing": 1.2491498225582471,
+   "base200 / nothing": 0.6392130844005555,
+   "one / nothing": 0.6003353494831044,
+   "one / first200": 0.48059515251230894,
+   "projects where first200 loses to nothing": 0.6
+  }
+ },
+ "exam_local local all": {
+  "sessions": 588,
+  "all": {
+   "price": 14918.678817281192,
+   "nothing": 177121.25310108843,
+   "first200": 192270.09619597395,
+   "base200": 90865.50821174569,
+   "one": 100178.56932205688,
+   "everything": 473822.28571428574,
+   "first200 / nothing": 1.0855280934933291,
+   "base200 / nothing": 0.5130130157778751,
+   "one / nothing": 0.565593160437285,
+   "one / first200": 0.52103042180802,
+   "projects where first200 loses to nothing": 0.4
+  },
+  "without_named": {
+   "price": 9184.26616084044,
+   "nothing": 109039.73140956993,
+   "first200": 136849.41701574947,
+   "base200": 74692.21934338938,
+   "one": 68481.44848482871,
+   "everything": 473822.28571428574,
+   "first200 / nothing": 1.2550417654801633,
+   "base200 / nothing": 0.6850000305194623,
+   "one / nothing": 0.6280412433115954,
+   "one / first200": 0.5004146161393399,
+   "projects where first200 loses to nothing": 0.6
+  },
+  "fixed": {
+   "price": 10000.0,
+   "nothing": 118724.48979591837,
+   "first200": 141738.09523809524,
+   "base200": 74510.20408163265,
+   "one": 69540.7925170068,
+   "everything": 473822.28571428574,
+   "first200 / nothing": 1.1938404240080218,
+   "base200 / nothing": 0.6275891706059303,
+   "one / nothing": 0.5857325025068042,
+   "one / first200": 0.4906288066041132,
+   "projects where first200 loses to nothing": 0.4
+  }
+ },
+ "exam_cloud cloud above 200 notes": {
+  "sessions": 2923,
+  "all": {
+   "price": 16908.17576177075,
+   "nothing": 144138.87226541346,
+   "first200": 137098.7618744904,
+   "base200": 95284.38545294023,
+   "one": 84606.16233429335,
+   "everything": 199110.96784125897,
+   "first200 / nothing": 0.9511574478121376,
+   "base200 / nothing": 0.6610596014480127,
+   "one / nothing": 0.5869767190803451,
+   "one / first200": 0.6171183545169258,
+   "projects where first200 loses to nothing": 0.43283582089552236
+  },
+  "without_named": {
+   "price": 10210.497172337822,
+   "nothing": 87042.47982905025,
+   "first200": 111738.85523044749,
+   "base200": 86448.2578234765,
+   "one": 56449.054930587605,
+   "everything": 199110.96784125897,
+   "first200 / nothing": 1.2837278470225164,
+   "base200 / nothing": 0.9931731953554082,
+   "one / nothing": 0.6485230549664079,
+   "one / first200": 0.5051873389446173,
+   "projects where first200 loses to nothing": 0.7611940298507462
+  },
+  "fixed": {
+   "price": 10000.0,
+   "nothing": 85248.03284296955,
+   "first200": 110779.40472117688,
+   "base200": 85640.84844338009,
+   "one": 54656.32398221006,
+   "everything": 199110.96784125897,
+   "first200 / nothing": 1.299495144072558,
+   "base200 / nothing": 1.0046079139577815,
+   "one / nothing": 0.6411446945982824,
+   "one / first200": 0.4933798310234268,
+   "projects where first200 loses to nothing": 0.7014925373134329
+  }
+ },
+ "exam_cloud cloud all": {
+  "sessions": 6522,
+  "all": {
+   "price": 15915.536301731529,
+   "nothing": 105986.44168304258,
+   "first200": 74934.94617588706,
+   "base200": 56194.77103326347,
+   "one": 51779.633764108934,
+   "everything": 102727.29178166206,
+   "first200 / nothing": 0.7070238889610383,
+   "base200 / nothing": 0.5302071674537067,
+   "one / nothing": 0.4885496007023083,
+   "one / first200": 0.6909944746283256,
+   "projects where first200 loses to nothing": 0.1504424778761062
+  },
+  "without_named": {
+   "price": 9913.580416143805,
+   "nothing": 66017.57507420388,
+   "first200": 63569.2597115299,
+   "base200": 52234.63594265897,
+   "one": 35765.68644338722,
+   "everything": 102727.29178166206,
+   "first200 / nothing": 0.9629141882306027,
+   "base200 / nothing": 0.7912231838862173,
+   "one / nothing": 0.541760075300956,
+   "one / first200": 0.5626254986401894,
+   "projects where first200 loses to nothing": 0.3008849557522124
+  },
+  "fixed": {
+   "price": 10000.0,
+   "nothing": 66593.0696105489,
+   "first200": 63139.25758969641,
+   "base200": 51872.77491567004,
+   "one": 34903.89175099663,
+   "everything": 102727.29178166206,
+   "first200 / nothing": 0.9481355636397126,
+   "base200 / nothing": 0.7789515518511696,
+   "one / nothing": 0.524137000368392,
+   "one / first200": 0.5528080798449637,
+   "projects where first200 loses to nothing": 0.3008849557522124
+  }
+ }
+}

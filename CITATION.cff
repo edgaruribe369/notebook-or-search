@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "notebook-or-search: how many headlines of its memory should an agent always see?"
+abstract: "An agent can keep its long-term memory in a plain file that it always reads, or in a database that it searches. Both are one list with a cut: sort the notes, show the headlines of the first K, search the rest. This program finds the cheapest K from the prices of a project and from the places at which its needed notes stood in the past, and says up to how many notes showing everything is best. In public logs of agents that write software the plain file should not move into a database but stop growing, at a length of about a fifth of the price of knowing nothing."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+repository-code: "https://github.com/edgaruribe369/notebook-or-search"
+url: "https://github.com/edgaruribe369/notebook-or-search"
+license: Apache-2.0
+date-released: 2026-12-23
+keywords:
+  - "large language models"
+  - "agents"
+  - "long-term memory"
+  - "vector database"
+  - "prompt caching"
+  - "retrieval"
