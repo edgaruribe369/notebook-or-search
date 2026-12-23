@@ -1,6 +1,6 @@
 # notebook-or-search
 
-> **Status, December 23, 2026: working draft, not peer reviewed.** The theorems, the program and two exams with sealed marks are done (23 of 25 marks passed, both misses are named below). Still open: a test that asks a small language model to find the right line in lists of 8 to 512 lines. Its marks are sealed; the results will be added whatever they are.
+> **Status, December 23, 2026: working draft, not peer reviewed.** The theorems, the program, two exams and a reading test with a small model are done. 25 of 30 marks that we had sealed before the runs were met; the five misses are named below.
 
 **Should the memory of an agent be a plain file that it always reads, or a database that it searches?** And at how many notes should you switch?
 
@@ -17,7 +17,7 @@ The short answer from 148 public projects of agents that write software: **the p
 
 Or look at one line at a time: with these prices it pays for itself if its note is needed at least once in about 35 sessions (`miss / (headline * price)`).
 
-For our agents that's 44 lines (cloud) and 89 lines (own computer), whether the project has 100 notes or 4,000. Until then the file simply holds everything, and you need no database. If you don't know your numbers, start with 60 lines: at 10,000 tokens per miss that cost only 3% more than a learned length.
+For our agents that's 44 lines (cloud) and 89 lines (own computer), whether the project has 100 notes or 4,000. Until then the file simply holds everything, and you need no database. If you don't know your numbers, start with 60 lines: at 10,000 tokens per miss that cost only 3% more than a learned length. (With a small model, a few billion weights, keep it at about 32: it overlooks lines in long lists, see [below](#results).)
 
 **And if it never stops growing?** A file that is q times too long costs about `q / (1 + ln q)` times the best one: 3 times too long, 1.4 times the price; 10 times, 3 times; 30 times, 7 times.
 
@@ -95,7 +95,17 @@ Sorted by similarity to the first message, words and vectors alike, the needed f
 
 **Libraries with explicit questions** (63 pairs of a library and a search engine): here the end of the list is empty, and a search is right almost from the start. A fixed list of 20 results cost 31% more than the best length on average.
 
-**What we missed.** Mark 8 of the first exam: a trained model that gives every note its own chance didn't beat the simple rule for the local projects (it did for the cloud). Mark F1 of the second exam: 19 of 24 classes lay within a factor of 1.25 of the law for the endless file, and we had asked for 80%. All five misses are the two classes with the largest memories, where an endless file is even more expensive than the law says.
+**Can a small model find the line that it sees?** The formula counts a line that is shown as found. We gave Qwen3-4B (4 bits) lists of headlines and asked for the right one:
+
+| lines in the list | 8 | 32 | 128 | 512 | 20 from a search |
+|---|---|---|---|---|---|
+| 256 questions of a forum, headline = first 16 tokens of the post | 73% | 67% | 49% | 19% | 39% |
+| 104 moments at which an agent needs a file, headline = its name | 26% | 13% | 4% | 1% | 1% |
+| guessing | 12.5% | 3.1% | 0.8% | 0.2% | |
+
+So a small model gets lost in long lists. If you use one, keep the list short (about 32 lines) or put a search in front: with the 20 best results of a search it was right twice as often as with all 512 lines. We didn't measure how well the large models behind coding agents read such lists.
+
+**What we missed.** Mark 8 of the first exam: a trained model that gives every note its own chance didn't beat the simple rule for the local projects (it did for the cloud). Mark F1 of the second exam: 19 of 24 classes lay within a factor of 1.25 of the law for the endless file, and we had asked for 80%. All five misses are the two classes with the largest memories, where an endless file is even more expensive than the law says. In the reading test three of five marks failed: one curve was to fit all 16 rates of the forum (error 0.062, 0.050 was allowed), and at the moment of need the model with all 512 file names was to beat the best search engine (1 of 104 against 3) and the same model with 20 searched names (1 against 1).
 
 ## What it can't do
 
