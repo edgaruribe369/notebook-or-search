@@ -17,7 +17,7 @@ The short answer from 148 public projects of agents that write software: **the p
 
 Or look at one line at a time: with these prices it pays for itself if its note is needed at least once in about 35 sessions (`miss / (headline * price)`).
 
-For our agents that's 44 lines (cloud) and 89 lines (own computer), whether the project has 100 notes or 4,000. Until then the file simply holds everything, and you need no database. If you don't know your numbers, start with 60 lines: at 10,000 tokens per miss that cost only 3% more than a learned length. (With a small model, a few billion weights, keep it at about 32: it overlooks lines in long lists, see [below](#results).)
+For our agents that's 44 lines (cloud) and 89 lines (own computer), whether the project has 100 notes or 4,000. Until then the file simply holds everything, and you need no database. If you don't know your numbers, start with 60 lines: at 10,000 tokens per miss that cost only 3% to 7% more than a learned length. (With a small model, a few billion weights, keep it at about 32: it overlooks lines in long lists, see [below](#results).)
 
 **And if it never stops growing?** A file that is q times too long costs about `q / (1 + ln q)` times the best one: 3 times too long, 1.4 times the price; 10 times, 3 times; 30 times, 7 times.
 
@@ -112,7 +112,7 @@ So a small model gets lost in long lists. If you use one, keep the list short (a
 - Our notes are files that agents used again. Notes like "never push on Friday" leave no trace in a log. If forgetting such a note is expensive, it belongs in the list whatever its rank: a miss that costs ten times as much is worth a line at a tenth of the chance.
 - Nobody has run the same agent with both kinds of memory here. We calculated from logs of agents that had no such list.
 - 10,000 tokens per miss is a rough figure: the bill of all calls that only look around, divided by the opened files, in four of our data sets (8,800 to 13,800, at 1.25 / 0.1 / 5 for writing, reading and output). A third of it is for searches inside files that the agent already knew. All sizes are proportional to this number. Put in your own.
-- At 10,000 tokens per miss a fixed list of 60 by past use is almost as good (3% more expensive). The formula matters when your prices, sessions or needs are different: at 3,000 and 30,000 tokens the 60 lines cost 6% to 53% more.
+- At 10,000 tokens per miss a fixed list of 60 by past use is almost as good (3% more expensive in the first exam, 7% in the second). The formula matters when your prices, sessions or needs are different: at 3,000, 30,000 and 100,000 tokens the 60 lines cost 6% to 80% more.
 - Agents that write software may not be like yours. That's why the program reads your own log.
 
 ## Repeat it
